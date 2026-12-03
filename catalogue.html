@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link.rel="stylesheet" href ="style.css">
+    </head>
+    <body>
+        <div class ="catalogue-contain">
+<h2>book catalogue</h2>
+<table class ="catalogue-table">
+        <thead>
+            <tr>
+                <th>book image</th>
+                <th>book name</th>
+                <th>auther name</th>
+                <th>price</th>
+                <th>action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><img src = "cse images.jpg" alt ="book image" class ="book-image"></td>
+                <td>computer science</td>
+                <td>robert sedgewick </td>
+                <td>Rs. 3690 </td>
+                <td><button class="cart-btn">add to cart </button></td>
+            </tr>
+          <tr>
+            <td> <img src ="ece images.jpg" alt="book image"class = "book-img"></td>
+            <td>digital electronics </td>
+            <td>anil k.maini </td>
+            <td> Rs. 3690 </td>
+            <td><button class ="cart-btn">add to cart </button></td>
+          </tr>
+         <tr>
+            <td><img src = "me images.jpg"alt="book image"class= "book-img"></td>
+            <td>thermodyanamics </td>
+            <td> anup goel </td>
+            <td>Rs. 9630 </td>
+            <td><button class ="cart-btn"> add to cart </button></td>
+        </tr>
+        <tr>
+            <td><img src = "civil images.jpg"alt="book image"class= "book-img"></td>
+            <td>foundamental of civil engineering </td>
+            <td> charu C.Agarwal </td>
+            <td>Rs. 9630 </td>
+            <td><button class ="cart-btn"> add to cart </button></td>
+        </tr>
+
+        </tbody>
+</table>
+     <p class = "note"> select a category from the left panel to view more . </p>
+        </div>
+    </body>
+</html>
+<style>
+    .catalogue-container {
+        margin-left:240px;
+        margin-top: 100px;
+        padding: 30px;
+        font-family:'segoe UI',Arial,sans-serif;
+    }
+    .catalogue-table{
+        width: 100%;
+        border-collapse: collapse;
+        background:#fff ;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    .catalogue-table tr:hover{
+        background-color: #ffe0b3;
+        transition: background - color 0.3s ease;
+    }
+    .book-img{
+        width: 80px;
+        height: 100px;
+        object-fit: cover ;
+        border-radius: 4px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+</style>
